@@ -1,18 +1,18 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Sanyam%20Tyagi&fontSize=50&fontColor=ffffff" width="100%" alt="Sanyam Tyagi header banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Sanyam%20Tyagi&fontSize=48&fontColor=ffffff" width="100%" alt="Sanyam Tyagi header banner" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=B.Tech+in+AI+%26+Data+Science;Code+%E2%86%92+Build+%E2%86%92+Break+%E2%86%92+Learn+%E2%86%92+Repeat." alt="Typing animation: B.Tech in AI and Data Science. Code, Build, Break, Learn, Repeat." />
-
-<br/><br/>
-
-<a href="https://ai-portfolio-lime-three.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit%20Site-0A0A0A?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-<a href="mailto:sanyamtyagitauli@gmail.com"><img src="https://img.shields.io/badge/Email-Let's%20Talk-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-<a href="https://github.com/sanyamtyagi229"><img src="https://img.shields.io/badge/GitHub-sanyamtyagi229-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=7AA2F7&center=true&vCenter=true&width=650&lines=Code+%E2%86%92+Build+%E2%86%92+Break+%E2%86%92+Learn+%E2%86%92+Repeat.;Building+AI+%26+Full-Stack+Web+Apps.;Solving+DSA+Daily+in+Python%2C+C%2B%2B+%26+Java." alt="Typing animation" />
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=sanyamtyagi229&label=Profile%20Views&color=0e75b6&style=flat-square" alt="Profile views" />
+<a href="https://ai-portfolio-lime-three.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit%20Site-1a1b27?style=for-the-badge&logo=vercel&logoColor=7aa2f7" alt="Portfolio" /></a>
+<a href="mailto:sanyamtyagitauli@gmail.com"><img src="https://img.shields.io/badge/Email-Let's%20Talk-1a1b27?style=for-the-badge&logo=gmail&logoColor=ea4335" alt="Email" /></a>
+<a href="https://github.com/sanyamtyagi229"><img src="https://img.shields.io/badge/GitHub-sanyamtyagi229-1a1b27?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=sanyamtyagi229&label=Profile%20Views&color=7aa2f7&style=flat-square" alt="Profile views" />
 
 </div>
 
@@ -20,12 +20,11 @@
 
 ## 👨‍💻 About Me
 
-- 🎓 B.Tech student in AI & Data Science
+- 🎓 B.Tech student in **AI & Data Science**
 - 🤖 Machine learning and data analysis
-- 🌐 Full-stack web apps with React and FastAPI
-- 🧩 Competitive programming and DSA
-- 🌱 Currently learning dynamic programming and Docker
-- 📫 sanyamtyagitauli@gmail.com
+- 🌐 Full-stack web apps with **React** and **FastAPI**
+- 🧩 Competitive programming and **DSA**
+- 🌱 Currently learning **dynamic programming** and **Docker**
 
 ---
 
@@ -33,42 +32,23 @@
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=react,ts,vite,tailwind,html,css,python,fastapi,numpy,pandas,cpp,java,git,vscode,docker,linux&theme=dark&perline=8" alt="Tech stack icons" />
-
-</div>
-
-<br/>
-
-<div align="center">
-
-<table>
+<table border="0">
   <tr>
-    <td align="center" width="33%"><b>🎨 Frontend</b></td>
-    <td align="center" width="33%"><b>🧠 Backend & ML</b></td>
-    <td align="center" width="33%"><b>⚙️ Languages & Tools</b></td>
+    <td align="right"><b>Frontend</b></td>
+    <td align="left">
+      <img src="https://skillicons.dev/icons?i=react,ts,vite,tailwind,html,css&theme=dark" alt="Frontend stack" />
+    </td>
   </tr>
   <tr>
-    <td align="center">
-      <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" /><br/>
-      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" /><br/>
-      <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite" /><br/>
-      <img src="https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" /><br/>
-      <img src="https://img.shields.io/badge/HTML%2FCSS-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML and CSS" />
+    <td align="right"><b>Backend & ML</b></td>
+    <td align="left">
+      <img src="https://skillicons.dev/icons?i=python,fastapi,sklearn&theme=dark" alt="Backend and ML stack" />
     </td>
-    <td align="center">
-      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" /><br/>
-      <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" /><br/>
-      <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy" /><br/>
-      <img src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="pandas" /><br/>
-      <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn" />
-    </td>
-    <td align="center">
-      <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++" /><br/>
-      <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" /><br/>
-      <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" /><br/>
-      <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white" alt="VS Code" /><br/>
-      <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" /><br/>
-      <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux" />
+  </tr>
+  <tr>
+    <td align="right"><b>Languages & Tools</b></td>
+    <td align="left">
+      <img src="https://skillicons.dev/icons?i=cpp,java,git,vscode,docker,linux&theme=dark" alt="Languages and Tools" />
     </td>
   </tr>
 </table>
@@ -91,6 +71,7 @@
       <img src="https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind" />
       <br/><br/>
       <a href="https://github.com/sanyamtyagi229/ai-portfolio"><img src="https://img.shields.io/badge/View%20Repo-→-238636?style=for-the-badge" alt="View ai-portfolio repo" /></a>
+      <a href="https://ai-portfolio-lime-three.vercel.app/"><img src="https://img.shields.io/badge/Live%20Demo-↗-7aa2f7?style=for-the-badge" alt="Live Demo" /></a>
     </td>
     <td align="center" width="50%">
       <h3>⭐ star-classifier</h3>
@@ -132,74 +113,3 @@ Arrays & Hashing        ██████████████████�
 Two Pointers / Sliding  ████████████████░░░░  80%
 Trees & Graphs          █████████████░░░░░░░  65%
 Dynamic Programming     ███████████░░░░░░░░░  55%
-```
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<table>
-  <tr>
-    <td align="center">
-      <img height="190" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=sanyamtyagi229&show_icons=true&theme=tokyonight&bg_color=0D1117&hide_border=true&count_private=true" />
-    </td>
-    <td align="center">
-      <img height="190" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sanyamtyagi229&layout=compact&theme=tokyonight&bg_color=0D1117&hide_border=true&langs_count=8" />
-    </td>
-  </tr>
-  <tr>
-    <td align="center" colspan="2">
-      <img alt="GitHub streak" src="https://streak-stats.demolab.com/?user=sanyamtyagi229&theme=tokyonight&background=0D1117&hide_border=true" />
-    </td>
-  </tr>
-</table>
-
-</div>
-
----
-
-## 🏆 Trophies
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=sanyamtyagi229&theme=tokyonight&no-frame=true&column=7&margin-w=8&margin-h=8" alt="GitHub trophies" />
-
-</div>
-
----
-
-## 📈 Contribution Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=sanyamtyagi229&theme=tokyo-night&hide_border=true&area=true&radius=8" alt="Contribution activity graph" />
-
-</div>
-
----
-
-## 💬 Dev Quote
-
-<div align="center">
-
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" alt="Random developer quote" />
-
-</div>
-
----
-
-<div align="center">
-
-## 📫 Let's Connect
-
-<a href="mailto:sanyamtyagitauli@gmail.com"><img src="https://img.shields.io/badge/Email-sanyamtyagitauli%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-<a href="https://ai-portfolio-lime-three.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-0A0A0A?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-<a href="https://github.com/sanyamtyagi229"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-
-<br/><br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" width="100%" alt="Footer banner" />
-
-</div>
