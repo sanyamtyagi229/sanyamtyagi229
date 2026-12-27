@@ -1,12 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=240&section=header&text=Sanyam%20Tyagi&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20%26%20Data%20Science%20%C2%B7%20Builder%20%C2%B7%20Problem%20Solver&descAlignY=60&descAlign=50" width="100%" alt="Sanyam Tyagi header banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Sanyam%20Tyagi&fontSize=50&fontColor=ffffff" width="100%" alt="Sanyam Tyagi header banner" />
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=58A6FF&center=true&vCenter=true&width=760&lines=Hi,+I%27m+Sanyam+Tyagi+%F0%9F%91%8B;B.Tech+in+AI+%26+Data+Science;Building+ML+models+and+full-stack+apps;Code+%E2%86%92+Build+%E2%86%92+Break+%E2%86%92+Learn+%E2%86%92+Repeat." />
-  <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=0969DA&center=true&vCenter=true&width=760&lines=Hi,+I%27m+Sanyam+Tyagi+%F0%9F%91%8B;B.Tech+in+AI+%26+Data+Science;Building+ML+models+and+full-stack+apps;Code+%E2%86%92+Build+%E2%86%92+Break+%E2%86%92+Learn+%E2%86%92+Repeat." />
-  <img alt="Typing animation: Hi, I'm Sanyam Tyagi. B.Tech in AI and Data Science. Building ML models and full-stack apps. Code, Build, Break, Learn, Repeat." src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=58A6FF&center=true&vCenter=true&width=760&lines=Hi,+I%27m+Sanyam+Tyagi+%F0%9F%91%8B;B.Tech+in+AI+%26+Data+Science;Building+ML+models+and+full-stack+apps;Code+%E2%86%92+Build+%E2%86%92+Break+%E2%86%92+Learn+%E2%86%92+Repeat." />
-</picture>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=B.Tech+in+AI+%26+Data+Science;Code+%E2%86%92+Build+%E2%86%92+Break+%E2%86%92+Learn+%E2%86%92+Repeat." alt="Typing animation: B.Tech in AI and Data Science. Code, Build, Break, Learn, Repeat." />
 
 <br/><br/>
 
@@ -20,35 +16,16 @@
 
 </div>
 
-<div align="center">
-
-> *"Code → Build → Break → Learn → Repeat."*
-
-</div>
-
 ---
 
 ## 👨‍💻 About Me
 
-```bash
-$ whoami
-sanyam tyagi
-
-$ cat profile.yaml
-```
-
-```yaml
-role:        B.Tech Student · AI & Data Science
-focus:
-  - Machine learning & data analysis
-  - Full-stack web apps (React + FastAPI)
-  - Competitive programming & DSA
-now_learning:
-  - Advanced dynamic programming
-  - Deploying models with Docker
-motto:       "Code -> Build -> Break -> Learn -> Repeat."
-contact:     sanyamtyagitauli@gmail.com
-```
+- 🎓 B.Tech student in AI & Data Science
+- 🤖 Machine learning and data analysis
+- 🌐 Full-stack web apps with React and FastAPI
+- 🧩 Competitive programming and DSA
+- 🌱 Currently learning dynamic programming and Docker
+- 📫 sanyamtyagitauli@gmail.com
 
 ---
 
