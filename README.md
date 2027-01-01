@@ -108,7 +108,7 @@
 
 ## 🧠 DSA Progress
 
-```text
+````text
 Arrays & Hashing        ██████████████████░░  90%
 Two Pointers / Sliding  ████████████████░░░░  80%
 Trees & Graphs          █████████████░░░░░░░  65%
