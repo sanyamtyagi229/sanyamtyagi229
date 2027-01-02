@@ -1,3 +1,18 @@
+<p align="center">
+  <a href="https://github.com/sanyamtyagi229?tab=repositories">
+    <img src="assets/banner.png" alt="Sanyam Tyagi — a pixel-art coding desk on a rainy night" width="100%">
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/sanyamtyagi229?tab=followers">
+    <img src="https://img.shields.io/github/followers/sanyamtyagi229?style=for-the-badge&logo=github&label=Followers&color=5865F2" alt="GitHub followers">
+  </a>
+  &nbsp;
+  <a href="https://github.com/sanyamtyagi229?tab=repositories&amp;sort=stargazers">
+    <img src="https://img.shields.io/github/stars/sanyamtyagi229?style=for-the-badge&logo=github&label=Total%20Stars&color=F5B301" alt="Total GitHub stars">
+  </a>
+</p>
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Sanyam%20Tyagi&fontSize=48&fontColor=ffffff" width="100%" alt="Sanyam Tyagi header banner" />
