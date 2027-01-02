@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://github.com/sanyamtyagi229?tab=repositories">
-    <img src="assets/banner.png" alt="Sanyam Tyagi — a pixel-art coding desk on a rainy night" width="100%">
+    <img src="banner.png" alt="Sanyam Tyagi — a pixel-art coding desk on a rainy night" width="100%">
   </a>
 </p>
 
@@ -13,8 +13,6 @@
     <img src="https://img.shields.io/github/stars/sanyamtyagi229?style=for-the-badge&logo=github&label=Total%20Stars&color=F5B301" alt="Total GitHub stars">
   </a>
 </p>
-<div align="center">
-
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Sanyam%20Tyagi&fontSize=48&fontColor=ffffff" width="100%" alt="Sanyam Tyagi header banner" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=7AA2F7&center=true&vCenter=true&width=650&lines=Code+%E2%86%92+Build+%E2%86%92+Break+%E2%86%92+Learn+%E2%86%92+Repeat.;Building+AI+%26+Full-Stack+Web+Apps.;Solving+DSA+Daily+in+Python%2C+C%2B%2B+%26+Java." alt="Typing animation" />
